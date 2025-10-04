@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes move {
+            0% {
+                transform: translate(0px);
+                background: red;
+            }
+
+            50% {
+                transform: translate(100px);
+                background: orange;
+            }
+
+            100% {
+                transform: translate(0px);
+                background: red;
+            }
+        }
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background: red;
+            animation: move 2s infinite;
+        }
+    </style>
+    <div class="animated-box">Harshal</div>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Forum&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary: #536942;
+    --secondary: #ffd936;
+    --white: #efefef;
+}
+
+body{
+    font-family: 'DM Sans', sans-serif;
+    color: var(--primary);
+    scroll-behavior: smooth;
+}
+
+#main{
+    background-image: url("./img/main.jpg");
+    min-height: 70vh;
+    background-position: bottom center;
+    background-size: cover;
+}
+
+section{
+    margin: 70px auto;
+}
+
+a{
+    text-decoration: none;
+}
+.container{
+   max-width: 1200px;
+    padding: 16px;
+    margin: auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-list{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav-list a{
+    color: var(--white);
+}
+
+/* style for menu button  */
+.menu-btn{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: none;
+}
+
+/* style for all buttons */
+.btn{
+    padding: 12px 20px;
+    background: transparent;
+    outline: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-secondary{
+    border: 2px solid var(--white);
+    color: var(--white);
+    font-weight: bold;
+}
+.btn-primary{
+    border: none;
+    background-color: var(--secondary);
+    color: var(--primary);
+}
+.main-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    color: var(--white);
+}
+.main-content .intro-heading{
+    font-size: 35px;
+}
+.main-content .main-heading{
+    font-size: 60px;
+    /* margin-top: 10px; */
+    /* padding: 10px; */
+}
+.main-content p{
+    max-width: 250px;
+    margin-bottom: 10px;
+}
+
+/* section services  */
+
+.section-title h1{
+    font-size: 35px;
+    text-align: center;
+}
+.section-title .line{
+    width: 150px;
+    height: 4px;
+    border: 10px;
+    background: var(--secondary);
+    margin: auto;
+}
+.services{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.service{
+    width: 350px;
+    /* margin: 20px auto; */
+}
+.service img{
+    max-width: 350px;
+    transition: transform 0.3s ease;
+}
+.service img:hover{
+    transform: scale(1.05);
+}
+
+/* testemonial section styling */
+
+#testemonial{
+    background: #f1f2fa;
+}
+#testemonial .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    gap: 30px;
+    padding: 40px 16px;
+}
+
+#testemonial h1{
+    font-size: 27px;
+    font-family: "Forum", sans-serif;
+    text-align: center;
+}
+#testemonial .profile{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* About section styling */
+#about .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+#about .container .about-content{
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: start;
+}
+#about .container .about-content h1{
+    font-family: "Forum", sans-serif;
+    font-size: 27px;
+}
+
+/* question section styling  */
+
+#questions{
+    background-image: url("./img/main-2.jpg");
+    background-position: bottom center;
+    background-size: cover;
+}
+#questions .container{
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 500px;
+    text-align: center;
+}
+#questions .container h1{
+    font-size: 40px;
+}
+
+/* footer section styling  */
+
+footer .container{
+    display: flex;
+    padding: 40px 16px;
+    justify-content: space-evenly;
+}
+footer .container .footer-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.footer-links li a{
+    color: var(--primary);
+}
+
+
+
+/* Responsive header code section  */
+
+@media (max-width: 520px) {
+    .nav-list{
+        flex-direction: column;
+        background: gray;
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        width: 80%;
+        height: 60vh;
+        padding-top: 80px;
+        text-align: center;
+        transition: all 0.4s ease;
+        display: none;
+        margin-top: 30px;
+    }
+    .nav-list.active{
+        display: block;
+    }
+    .nav-list li:not(:last-child){
+        /* text-align: left; */
+        width: 70%;
+        margin: 0 auto;
+        padding: 10px 30px;
+        border-bottom: 1px solid var(--white);
+    }
+
+    .menu-btn{
+        display: block;
+    }
+    #nav-button{
+        margin-top: 30px;
+    }
+    .services .service img{
+        width: 98%;
+        margin: 5px auto;
+    }
+}
+
+/* responsiveness for about section  */
+@media (max-width: 664px) {
+    #about .container{
+        flex-direction: column;
+    }
+    #about .container .about-content{
+        padding: 2rem;
+    }
+    #about .container .about-img{
+        width: 100%;
+        display: grid;
+        place-items: center;
+    }
+    #about .container .about-img img{
+        max-width: 98%;
+        margin: 10px auto;
+    }
+
+}
+
+/* responsive footer styling */
+@media (max-width: 800px) {
+    footer .container{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+}

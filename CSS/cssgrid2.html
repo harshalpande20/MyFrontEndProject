@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 100px 100px 100px;
+            gap: 5px;
+        }
+
+        .item1 {
+            grid-column: span 2;
+            background: orange;
+        }
+
+        .item2 {
+            grid-row: span 2;
+            background: lightgreen;
+        }
+
+        .item {
+            background: lightblue;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+    <div class="container">
+        <div class="item1"> Harshal 1 span 2 cols</div>
+        <div class="item2"> Harshal 2 span 2 cols</div>
+        <div class="item"> Harshal 3</div>
+        <div class="item"> Harshal 4</div>
+        <div class="item"> Harshal 5</div>
+    </div>
+</head>
+
+<body>
+
+</body>
+
+</html>

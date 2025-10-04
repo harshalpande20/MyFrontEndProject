@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 40px;
+            background: #f5f5f5;
+        }
+
+        .box {
+            width: 140px;
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 12px;
+            transition: transform 0.6s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 3D Transforms */
+        .rotateX {
+            background: dodgerblue;
+            transform: rotateX(45deg);
+        }
+
+        .rotateY {
+            background: seagreen;
+            transform: rotateY(45deg);
+        }
+
+        .rotateZ {
+            background: tomato;
+            transform: rotateZ(45deg);
+        }
+
+        .perspective-container {
+            perspective: 250px;
+        }
+
+        .perspective {
+            background: goldenrod;
+            transform: rotateY(45deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box rotateX">rotateX</div>
+    <div class="box rotateY">rotateY</div>
+    <div class="box rotateZ">rotateZ</div>
+    <div class="perspective-container">
+        <div class="box perspective">Perspective</div>
+</body>
+
+</html>
